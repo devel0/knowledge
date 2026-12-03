@@ -264,8 +264,8 @@ references for linux admin and development
 - [System.Linq.Dynamic.Core](doc/system-linq-dynamic-core.md)
 - [create db server using docker](doc/docker-db-server.md)
 - postgres
-  - [create psql container](doc/create-pgsql-container.md)
-  - [backup restore](doc/psql-backup-restore.md)
+  - [create and upgrade psql container](doc/create-pgsql-container.md)
+  - [backup restore](doc/psql-backup-restore.md)  
   - [password in file](doc/psql-password-in-file.md)
   - [select datetime timezone](doc/select-datetime-timezone.md)
   - pgadmin install `docker run --restart=unless-stopped --name=pgadmin -p 8080:80     -e 'PGADMIN_DEFAULT_EMAIL=email'     -e 'PGADMIN_DEFAULT_PASSWORD=pass'     -d dpage/pgadmin4`

@@ -32,3 +32,18 @@ psql -h localhost -U postgres
 ```sh
 echo "CREATE USER dbuser WITH PASSWORD '$(cat ~/security/psql-user)' CREATEDB" | psql -h localhost -U postgres
 ```
+
+## upgrade postgres
+
+```sh
+docker volume create pgdata-new
+docker run -e POSTGRES_PASSWORD=`cat ~/security/postgrespwdfile` --name postgres-new --mount source=pgdata-new,target=/var/lib/postgresql -d postgres
+
+docker exec postgres pg_dumpall -U postgres | docker exec -i postgres-new psql -U postgres
+```
+
+then remove `postgres` and `postgres-new` container and recreate new one
+
+```sh
+docker run -e POSTGRES_PASSWORD=`cat ~/security/postgrespwdfile` --name postgres --mount source=pgdata-new,target=/var/lib/postgresql -d -p 5432:5432/tcp postgres
+```
