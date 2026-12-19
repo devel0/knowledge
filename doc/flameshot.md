@@ -1,5 +1,7 @@
 # flameshot
 
+install v15 by download [artifact](https://github.com/flameshot-org/flameshot/releases/download/v15.0.0/flameshot-v15.0.0+git0.f4f2e4e-artifact-ubuntu-24.04-amd64.zip)
+
 to make flameshot work with capture follow screen pointer need a support script
 
 ```sh
