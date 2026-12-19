@@ -440,7 +440,9 @@ references for linux admin and development
   - [purge old kernels](https://askubuntu.com/a/1450263)
   - [disable kde graphical ask pass](./doc/kde-disable-ask-pass.md)
 - desktop
-  - [kubuntu 26.04 post install](./doc/kubuntu-desktop-26.04-post-install.md)
+  - kubuntu 26.04
+    - [kubuntu 26.04 post install](./doc/kubuntu-desktop-26.04-post-install.md)
+    - [flameshot](./doc/flameshot.md)
   - enable nvidia drivers `ubuntu-drivers install`
 - kde
   - [disable input method completion](doc/kde-disable-input-method-completion.md)
